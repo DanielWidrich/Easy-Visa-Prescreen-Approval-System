@@ -56,7 +56,7 @@ Hyperparameter tuning emphasized generalization through feature subsampling, lar
 
 ## Repository Structure
 
-- `AIML_ML_Project_full_code_notebook.ipynb`  
+- `EasyVisa_Full_Code_Notebook.ipynb`  
   End-to-end pipeline including EDA, feature engineering, model training, hyperparameter tuning, and evaluation.
 
 ---
